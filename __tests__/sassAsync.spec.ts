@@ -18,8 +18,8 @@ interface StreamObservation {
 /**
  * Observe a plugin stream until it closes
  *
- * @param stream The plugin stream
- * @param run The function writing the files
+ * @param stream - The plugin stream
+ * @param run - The function writing the files
  * @returns The emitted error, if any, and the observed events
  */
 const observeStream = (stream: Transform, run: () => void): Promise<StreamObservation> =>

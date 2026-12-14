@@ -44,7 +44,7 @@ type PluginErrorWithSassFields = PluginError & {
  * Sass may report sources as `file:` URLs whose pathname is percent-encoded, so they must be
  * decoded before they can be compared or displayed.
  *
- * @param source The source returned by Sass
+ * @param source - The source returned by Sass
  * @returns The decoded path
  */
 const decodeSourcePath = (source: string): string => {
@@ -66,9 +66,9 @@ const decodeSourcePath = (source: string): string => {
  * against the compiled file's directory as in v2.0.4, instead of becoming absolute paths with a
  * stripped leading slash (#1038).
  *
- * @param sourcePath The source path
- * @param base The Vinyl base directory
- * @param fileDir The directory of the file being compiled
+ * @param sourcePath - The source path
+ * @param base - The Vinyl base directory
+ * @param fileDir - The directory of the file being compiled
  * @returns The path relative to the base or to the file directory
  */
 const toRelativeSource = (sourcePath: string, base: string, fileDir: string): string => {
@@ -87,8 +87,8 @@ const toRelativeSource = (sourcePath: string, base: string, fileDir: string): st
 /**
  * Resolve the file where a Sass error occurred
  *
- * @param error The Sass error
- * @param file The Vinyl file
+ * @param error - The Sass error
+ * @param file - The Vinyl file
  * @returns The decoded file path
  */
 const resolveErrorPath = (error: SassError, file: BufferFile): string => {
@@ -108,8 +108,8 @@ const resolveErrorPath = (error: SassError, file: BufferFile): string => {
 /**
  * Create plugin error from Sass error
  *
- * @param error The error thrown by Sass
- * @param file The Vinyl file
+ * @param error - The error thrown by Sass
+ * @param file - The Vinyl file
  * @returns A standard Gulp Plugin Error
  */
 const createError = (error: unknown, file: BufferFile): PluginError => {
@@ -139,7 +139,7 @@ const createError = (error: unknown, file: BufferFile): PluginError => {
 /**
  * Create a plugin error for non-Sass errors
  *
- * @param error The thrown error
+ * @param error - The thrown error
  * @returns A standard Gulp Plugin Error
  */
 const createNonSassError = (error: unknown): PluginError =>
@@ -148,8 +148,8 @@ const createNonSassError = (error: unknown): PluginError =>
 /**
  * Handles returning the file to the stream
  *
- * @param file The Vinyl file
- * @param result The Sass compile result
+ * @param file - The Vinyl file
+ * @param result - The Sass compile result
  * @returns The transformed Vinyl file
  */
 const handleFile = (
@@ -204,8 +204,8 @@ const handleFile = (
 /**
  * Create the Sass options for a file without mutating the user's options
  *
- * @param file The Vinyl file
- * @param pluginOptions The options provided by the user
+ * @param file - The Vinyl file
+ * @param pluginOptions - The options provided by the user
  * @returns The options used to compile the file
  */
 const createOptions = (
@@ -241,9 +241,9 @@ const createOptions = (
 /**
  * Push the compiled file or report an error while handling it
  *
- * @param file The Vinyl file
- * @param result The Sass compile result
- * @param callback The transform callback
+ * @param file - The Vinyl file
+ * @param result - The Sass compile result
+ * @param callback - The transform callback
  */
 const handleResult = (
   file: BufferFileWithSourceMap,
@@ -277,7 +277,7 @@ interface AsyncRenderOptions extends RenderOptions {
 /**
  * Compile a file with the synchronous Sass compiler
  *
- * @param renderOptions The render options
+ * @param renderOptions - The render options
  */
 const renderSync = ({ callback, content, file, options }: RenderOptions): void => {
   let result: CompileResult;
@@ -298,7 +298,7 @@ const renderSync = ({ callback, content, file, options }: RenderOptions): void =
 /**
  * Compile a file with the asynchronous Sass compiler
  *
- * @param renderOptions The render options
+ * @param renderOptions - The render options
  */
 const renderAsync = ({ callback, content, file, options, stream }: AsyncRenderOptions): void => {
   void (async (): Promise<void> => {
@@ -343,8 +343,8 @@ type PrivateGulpSass = (
 /**
  * Main Gulp Sass function
  *
- * @param pluginOptions The Sass options
- * @param sync Whether to use synchronous compilation
+ * @param pluginOptions - The Sass options
+ * @param sync - Whether to use synchronous compilation
  * @returns A Transform stream
  */
 const main: PrivateGulpSass = (pluginOptions, sync) =>

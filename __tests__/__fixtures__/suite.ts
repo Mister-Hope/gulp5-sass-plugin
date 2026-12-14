@@ -24,8 +24,8 @@ export type {
 /**
  * Define the tests shared by the sync and async plugin suites
  *
- * @param describeName The name of the `describe` block
- * @param plugin The plugin under test
+ * @param describeName - The name of the `describe` block
+ * @param plugin - The plugin under test
  */
 export const defineSassSuite = (describeName: string, plugin: SassSuitePlugin): void => {
   describe(describeName, () => {

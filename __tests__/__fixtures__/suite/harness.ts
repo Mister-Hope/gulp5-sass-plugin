@@ -9,9 +9,9 @@ import type { SassPluginOptions, SassSuiteContext } from "./types.js";
 /**
  * Compile files through the plugin and collect everything it emits
  *
- * @param context The Sass suite context
- * @param input The file or files to write
- * @param options The plugin options
+ * @param context - The Sass suite context
+ * @param input - The file or files to write
+ * @param options - The plugin options
  * @returns The emitted files
  */
 export const collectOutput = (
@@ -23,9 +23,9 @@ export const collectOutput = (
 /**
  * Compile a single file and return the emitted file
  *
- * @param context The Sass suite context
- * @param file The file to compile
- * @param options The plugin options
+ * @param context - The Sass suite context
+ * @param file - The file to compile
+ * @param options - The plugin options
  * @returns The emitted file
  */
 export const compileOne = async (
@@ -43,9 +43,9 @@ export const compileOne = async (
 /**
  * Compile files and return the error emitted by the plugin
  *
- * @param context The Sass suite context
- * @param input The file or files to write
- * @param options The plugin options
+ * @param context - The Sass suite context
+ * @param input - The file or files to write
+ * @param options - The plugin options
  * @returns The emitted error
  */
 export const captureError = async (
@@ -65,9 +65,9 @@ export const captureError = async (
 /**
  * Compile files and assert that the plugin emits a `PluginError`
  *
- * @param context The Sass suite context
- * @param input The file or files to write
- * @param options The plugin options
+ * @param context - The Sass suite context
+ * @param input - The file or files to write
+ * @param options - The plugin options
  * @returns The emitted `PluginError`
  */
 export const capturePluginError = async (
