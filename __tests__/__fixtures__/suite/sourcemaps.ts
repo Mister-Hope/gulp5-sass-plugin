@@ -39,7 +39,7 @@ const getSourceMap = (file: BufferFile): CompiledSourceMap => {
 /**
  * Create an importer that reports a custom source map URL
  *
- * @param sourceMapUrl The URL reported for the imported file
+ * @param sourceMapUrl - The URL reported for the imported file
  * @returns The Sass importer
  */
 const createImporter = (sourceMapUrl: URL): SassPluginOptions["importer"] => ({

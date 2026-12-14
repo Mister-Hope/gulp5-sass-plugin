@@ -33,8 +33,8 @@ export const createVinyl = (filename: string, contents?: Buffer): Vinyl => {
 /**
  * Create a Vinyl file from a path outside the fixture directory
  *
- * @param filePath The path of the file
- * @param contents The file contents, read from disk when omitted
+ * @param filePath - The path of the file
+ * @param contents - The file contents, read from disk when omitted
  * @returns The Vinyl file
  */
 export const createVinylAt = (filePath: string, contents: Buffer | string | null = null): Vinyl =>
@@ -56,7 +56,7 @@ export const normalizeEOL = (str: Buffer | string): string =>
 /**
  * Throw a plain string, used to test that non-Error exceptions are wrapped
  *
- * @param reason The value to throw
+ * @param reason - The value to throw
  */
 export const throwString = (reason: string): never => {
   // oxlint-disable-next-line typescript/only-throw-error
@@ -69,10 +69,10 @@ export const throwString = (reason: string): never => {
  * The returned promise rejects when the stream emits an error or when it does not settle in time,
  * which makes hanging streams fail the test instead of timing out the whole run.
  *
- * @param stream The plugin stream
- * @param input The file or files to write
- * @param onData An optional additional `data` listener, used to simulate a downstream consumer that
- *   throws
+ * @param stream - The plugin stream
+ * @param input - The file or files to write
+ * @param onData - An optional additional `data` listener, used to simulate a downstream consumer
+ *   that throws
  * @returns The emitted files
  */
 export const collectStream = (
@@ -116,7 +116,7 @@ export const collectStream = (
 /**
  * Read the inline source map from compiled CSS
  *
- * @param css The compiled CSS
+ * @param css - The compiled CSS
  * @returns The parsed source map
  */
 export const parseInlineSourceMap = (css: string): InlineSourceMap => {
