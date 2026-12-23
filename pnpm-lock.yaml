@@ -1764,8 +1764,8 @@ packages:
     resolution: {integrity: sha512-bUi/yjmtKYcRVUtWRGr0UA6xEFh2I6zWUwMrUXB3s7bmYCaZ8a+0ZsTRkrawh/mzlSD1Y0Ph8bp/U+TvBpWDNw==}
     engines: {node: '>=0.10.0'}
 
-  is-promise@2.2.2:
-    resolution: {integrity: sha512-+lP4/6lKUBfQjZ2pdxThZvLUAafmZb8OAxFb8XXtiQmS35INgr85hdOGoEs124ez1FCnZJt6jau/T+alh58QFQ==}
+  is-promise@4.0.0:
+    resolution: {integrity: sha512-hvpoI6korhJMnej285dSg6nu1+e6uxs7zG3BYAm5byqDsgJNWwxzM6z6iZiAgQR4TJ30JmBTOwqZUw3WlyH3AQ==}
 
   is-relative@1.0.0:
     resolution: {integrity: sha512-Kw/ReK0iqwKeu0MITLFuj0jbPAmEiOsIwyIXvvbfa6QfmN9pkD1M+8pdk7Rl/dTKbH34/XBFMbgD4iMJhLQbGA==}
@@ -1899,8 +1899,8 @@ packages:
     resolution: {integrity: sha512-8y/eV9QQZCiyn1SprXSrCmqJN0yNRATe+PO8ztwqrvrbdRLA3eYJF0yaR0YayLWkMbsQSKWS9N2gPcGEc4UsZg==}
     engines: {node: '>=0.10.0'}
 
-  memoizee@0.4.17:
-    resolution: {integrity: sha512-DGqD7Hjpi/1or4F/aYAspXKNm5Yili0QDAFAY4QYvpqpgiY6+1jOfqpmByzjxbWd/T9mChbCArXAbDAsTm5oXA==}
+  memoizee@0.4.18:
+    resolution: {integrity: sha512-WPNEawyhE1qKFYQ5u77p70DMQie9U5Fzo/wygjqDbHhDPl9mvRztq5vrjtUnSOSUTmuRIJ/zXoHC75xjSVxz+g==}
     engines: {node: '>=0.12'}
 
   merge2@1.4.1:
@@ -3476,7 +3476,7 @@ snapshots:
   debug-fabulous@1.1.0(supports-color@7.2.0):
     dependencies:
       debug: 3.2.7(supports-color@7.2.0)
-      memoizee: 0.4.17
+      memoizee: 0.4.18
       object-assign: 4.1.1
     transitivePeerDependencies:
       - supports-color
@@ -3849,7 +3849,7 @@ snapshots:
 
   is-plain-object@5.1.0: {}
 
-  is-promise@2.2.2: {}
+  is-promise@4.0.0: {}
 
   is-relative@1.0.0:
     dependencies:
@@ -3952,13 +3952,13 @@ snapshots:
 
   map-cache@0.2.2: {}
 
-  memoizee@0.4.17:
+  memoizee@0.4.18:
     dependencies:
       d: 1.0.2
       es5-ext: 0.10.64
       es6-weak-map: 2.0.3
       event-emitter: 0.3.7
-      is-promise: 2.2.2
+      is-promise: 4.0.0
       lru-queue: 0.1.0
       next-tick: 1.1.0
       timers-ext: 0.1.8
